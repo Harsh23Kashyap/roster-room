@@ -1,0 +1,23 @@
+{
+  "files": {
+    "PROTOCOL.md": "c54a18a051a7b89d6237dd3989a21a73555fdcca9760b9898c7b152b3b987571",
+    "IMPLEMENTATION_NOTES.md": "d39a706aa576254ef7f1c7632c304b73617e1f2489f5c4192e2dd0c6225d0b88",
+    "package.json": "cabebafea1833d5bb61bfc4706cbb0a8741ed8eb9b4ae271cde456c39ebbe981",
+    "package-lock.json": "2875db59e56f4d14c8205b76d323361379bc0f037675ad69c473ae8758ac1fbe",
+    "freeze_inputs.mjs": "c5ce8e718fcfaec22315dfb7ef0067b32fb6f93a420a0ca2225d0eecf4a816d3",
+    "inputs.json": "1da93562bb8bdcdc8c8061a5b766da62d90d0e454602f05e435164aebbc6b3d4",
+    "study.mjs": "e61750051b87f37cd4b46de004af5358d577a9aba036c456db3a2055acdc53f0",
+    "run_study.mjs": "98c38c1be4e2efe72baf9d381e2692ed1c065778468cd0ff24eff47ece2dbf33",
+    "independent_check.mjs": "faea347c7af204d176213ca95d8074068da9a7555848d09f4e29e257a93b64fe",
+    "compare_repeat.py": "591396d63c3fdfc8df23706e41699dd781a4abea36844ef5a341080c55b176c4",
+    "summarize.py": "b98a7a3052a3f1bdcc1ebd35b09c590ded2c2d4f773b5a5d24410c04b0cec8e8",
+    "first-run/setup.jsonl": "2bc39c6bbb833d01b5a03bfce2873ed787ecaa3d474d6b05331c5b3641629c26",
+    "first-run/cases.jsonl": "333d3c41ef4d3df1b0ba6e7a9ff5a44c8bcc5111203c0e4c058a889601865a99",
+    "first-run/terminal.json": "c52b1539a4d2fb988ecd4c549f1dff3c34d1f10b9b5faddbc2f32d8d91ead499",
+    "first-run/independent-validation.json": "cbe65935c023312e651d68401bfc391f8fbf2cf8b598d45c6447d3c74713faa4",
+    "SUMMARY.json": "063a4daa751198c2ce7cb57fbfc749aefb67bd52c2fd8a563ef6dcfcd45102ef",
+    "REPRODUCTION.json": "5b2d57d5a035900c39cd1bec0230db7c19ccdc684ee390bd308fd406edfdc80b",
+    "FINDINGS.md": "2cf3ed7cbb1c4365f560d05450db00788134e2af2d6a43ffe702724132b9340b"
+  },
+  "scope": "Scientific first outcomes, protocol, inputs, implementations, independent validation and repeat evidence; later presentation edits must preserve these bytes."
+}

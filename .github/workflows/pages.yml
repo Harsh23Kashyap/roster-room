@@ -1,0 +1,54 @@
+name: Verify subgroup approval study and publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.7'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python verify_release.py
+      - run: npm ci --ignore-scripts
+      - run: python verify_site_data.py
+      - run: node --check site/app.js
+      - run: node --check site/presentation.js
+      - run: node freeze_inputs.mjs ci-inputs.json
+      - run: cmp inputs.json ci-inputs.json
+      - run: node run_study.mjs ci-fresh
+      - run: node independent_check.mjs ci-fresh
+      - run: python compare_repeat.py first-run ci-fresh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: roster-room-reproduction-${{ github.run_attempt }}
+          path: ci-fresh
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: site
+  deploy:
+    needs: verify
+    runs-on: ubuntu-22.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

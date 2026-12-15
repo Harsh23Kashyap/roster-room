@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@noble/curves": "2.5.0"
+  },
+  "name": "roster-room-study",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module"
+}

@@ -1,0 +1,754 @@
+{
+  "cases": 1248,
+  "policies": {
+    "majority": {
+      "cases": 1248,
+      "positives": 54,
+      "arms": {
+        "individual": {
+          "correct": 1248,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "approvals": 54
+        },
+        "stateless_asm": {
+          "correct": 1248,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "approvals": 54
+        },
+        "review_record": {
+          "correct": 1248,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "approvals": 54
+        },
+        "equation_only_diagnostic": {
+          "correct": 1146,
+          "false_approvals": 102,
+          "false_rejections": 0,
+          "approvals": 156
+        },
+        "stale_cache_diagnostic": {
+          "correct": 1140,
+          "false_approvals": 108,
+          "false_rejections": 0,
+          "approvals": 162
+        }
+      },
+      "primary_paired": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 1248
+      },
+      "families": {
+        "honest": {
+          "cases": 156,
+          "positives": 54,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 54
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 54
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 54
+            },
+            "equation_only_diagnostic": {
+              "correct": 54,
+              "false_approvals": 102,
+              "false_rejections": 0,
+              "approvals": 156
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 54
+            }
+          }
+        },
+        "add_claim": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "remove_claim": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "altered_message": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "corrupted_signature": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "changed_epoch": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 102,
+              "false_approvals": 54,
+              "false_rejections": 0,
+              "approvals": 54
+            }
+          }
+        },
+        "changed_roles": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 102,
+              "false_approvals": 54,
+              "false_rejections": 0,
+              "approvals": 54
+            }
+          }
+        },
+        "repeated_claim": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        }
+      }
+    },
+    "majority_security": {
+      "cases": 1248,
+      "positives": 40,
+      "arms": {
+        "individual": {
+          "correct": 1248,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "approvals": 40
+        },
+        "stateless_asm": {
+          "correct": 1248,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "approvals": 40
+        },
+        "review_record": {
+          "correct": 1248,
+          "false_approvals": 0,
+          "false_rejections": 0,
+          "approvals": 40
+        },
+        "equation_only_diagnostic": {
+          "correct": 1132,
+          "false_approvals": 116,
+          "false_rejections": 0,
+          "approvals": 156
+        },
+        "stale_cache_diagnostic": {
+          "correct": 1168,
+          "false_approvals": 80,
+          "false_rejections": 0,
+          "approvals": 120
+        }
+      },
+      "primary_paired": {
+        "gains": 0,
+        "losses": 0,
+        "ties": 1248
+      },
+      "families": {
+        "honest": {
+          "cases": 156,
+          "positives": 40,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 40
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 40
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 40
+            },
+            "equation_only_diagnostic": {
+              "correct": 40,
+              "false_approvals": 116,
+              "false_rejections": 0,
+              "approvals": 156
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 40
+            }
+          }
+        },
+        "add_claim": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "remove_claim": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "altered_message": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "corrupted_signature": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        },
+        "changed_epoch": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 116,
+              "false_approvals": 40,
+              "false_rejections": 0,
+              "approvals": 40
+            }
+          }
+        },
+        "changed_roles": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 116,
+              "false_approvals": 40,
+              "false_rejections": 0,
+              "approvals": 40
+            }
+          }
+        },
+        "repeated_claim": {
+          "cases": 156,
+          "positives": 0,
+          "arms": {
+            "individual": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stateless_asm": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "review_record": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "equation_only_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            },
+            "stale_cache_diagnostic": {
+              "correct": 156,
+              "false_approvals": 0,
+              "false_rejections": 0,
+              "approvals": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "proof_bytes_by_source_subset_size": [
+    {
+      "signers": 1,
+      "source_subsets": 20,
+      "asm_proof_bytes": 144,
+      "direct_signature_bytes": 48,
+      "asm_minus_direct_signature_bytes": 96,
+      "includes": "Serialized G2 subset key plus G1 ASM signature versus individual G1 signatures only.",
+      "excludes": "Shared registry, full-roster aggregate key, signer description, envelope, membership setup and storage; see separate setup ledger."
+    },
+    {
+      "signers": 2,
+      "source_subsets": 42,
+      "asm_proof_bytes": 144,
+      "direct_signature_bytes": 96,
+      "asm_minus_direct_signature_bytes": 48,
+      "includes": "Serialized G2 subset key plus G1 ASM signature versus individual G1 signatures only.",
+      "excludes": "Shared registry, full-roster aggregate key, signer description, envelope, membership setup and storage; see separate setup ledger."
+    },
+    {
+      "signers": 3,
+      "source_subsets": 48,
+      "asm_proof_bytes": 144,
+      "direct_signature_bytes": 144,
+      "asm_minus_direct_signature_bytes": 0,
+      "includes": "Serialized G2 subset key plus G1 ASM signature versus individual G1 signatures only.",
+      "excludes": "Shared registry, full-roster aggregate key, signer description, envelope, membership setup and storage; see separate setup ledger."
+    },
+    {
+      "signers": 4,
+      "source_subsets": 32,
+      "asm_proof_bytes": 144,
+      "direct_signature_bytes": 192,
+      "asm_minus_direct_signature_bytes": -48,
+      "includes": "Serialized G2 subset key plus G1 ASM signature versus individual G1 signatures only.",
+      "excludes": "Shared registry, full-roster aggregate key, signer description, envelope, membership setup and storage; see separate setup ledger."
+    },
+    {
+      "signers": 5,
+      "source_subsets": 12,
+      "asm_proof_bytes": 144,
+      "direct_signature_bytes": 240,
+      "asm_minus_direct_signature_bytes": -96,
+      "includes": "Serialized G2 subset key plus G1 ASM signature versus individual G1 signatures only.",
+      "excludes": "Shared registry, full-roster aggregate key, signer description, envelope, membership setup and storage; see separate setup ledger."
+    },
+    {
+      "signers": 6,
+      "source_subsets": 2,
+      "asm_proof_bytes": 144,
+      "direct_signature_bytes": 288,
+      "asm_minus_direct_signature_bytes": -144,
+      "includes": "Serialized G2 subset key plus G1 ASM signature versus individual G1 signatures only.",
+      "excludes": "Shared registry, full-roster aggregate key, signer description, envelope, membership setup and storage; see separate setup ledger."
+    }
+  ],
+  "setup": [
+    {
+      "roster_id": "roster-20261215-4",
+      "setup_contribution_bytes": 768,
+      "inter_member_contribution_bytes": 576,
+      "membership_storage_bytes": 192,
+      "individual_public_key_bytes": 384
+    },
+    {
+      "roster_id": "roster-20261215-6",
+      "setup_contribution_bytes": 1728,
+      "inter_member_contribution_bytes": 1440,
+      "membership_storage_bytes": 288,
+      "individual_public_key_bytes": 576
+    },
+    {
+      "roster_id": "roster-20261216-4",
+      "setup_contribution_bytes": 768,
+      "inter_member_contribution_bytes": 576,
+      "membership_storage_bytes": 192,
+      "individual_public_key_bytes": 384
+    },
+    {
+      "roster_id": "roster-20261216-6",
+      "setup_contribution_bytes": 1728,
+      "inter_member_contribution_bytes": 1440,
+      "membership_storage_bytes": 288,
+      "individual_public_key_bytes": 576
+    }
+  ],
+  "scope": "Authored functional census. No field data, novel cryptographic security proof, wallet integration, constant-time audit or latency improvement."
+}

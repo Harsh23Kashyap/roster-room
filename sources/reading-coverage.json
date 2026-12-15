@@ -1,0 +1,39 @@
+{
+  "paper_sha256": "6342e81c5c0873c2a0b2ec1d49d30aa04ab985572dd497f0e4bac6d46c9c04df",
+  "extracted_lines": 1725,
+  "text_ranges_read": [
+    [
+      1,
+      260
+    ],
+    [
+      261,
+      540
+    ],
+    [
+      541,
+      850
+    ],
+    [
+      851,
+      1140
+    ],
+    [
+      1141,
+      1430
+    ],
+    [
+      1431,
+      1725
+    ]
+  ],
+  "visual_pages": [
+    6,
+    15,
+    17
+  ],
+  "visual_scope": "Table 1, ASM framing, construction and correctness equations; not every rendered page",
+  "first_primary_download_failure": "HTTP 403",
+  "full_text_read": true,
+  "outcomes_exist": false
+}

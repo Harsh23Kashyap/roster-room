@@ -1,0 +1,8 @@
+{
+  "paper_url": "https://opencryptology.org/2018/483.pdf",
+  "original_url": "https://eprint.iacr.org/2018/483.pdf",
+  "original_failure": "HTTP 403",
+  "bytes": 563913,
+  "sha256": "6342e81c5c0873c2a0b2ec1d49d30aa04ab985572dd497f0e4bac6d46c9c04df",
+  "mirror_provenance": "Linked as PDF from Open Cryptology paper 2018/483; reported version 2019-02-25; not independently compared to blocked original"
+}

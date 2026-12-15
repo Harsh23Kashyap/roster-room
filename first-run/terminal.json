@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "input_sha256": "1da93562bb8bdcdc8c8061a5b766da62d90d0e454602f05e435164aebbc6b3d4",
+  "rosters": 4,
+  "cases": 1248,
+  "policy_decisions": 2496,
+  "cryptographic_checks": {
+    "logical_pairing_checks": 3464,
+    "physical_pairing_checks": 1168,
+    "physical_pairing_terms": 3404,
+    "memo_hits": 2296
+  }
+}

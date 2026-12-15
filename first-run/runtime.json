@@ -1,0 +1,5 @@
+{
+  "node": "v24.4.0",
+  "elapsed_seconds": 103.269,
+  "scope": "Descriptive single-process execution only; not a latency benchmark."
+}

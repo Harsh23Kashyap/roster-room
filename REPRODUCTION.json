@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "files": [
+    {
+      "path": "setup.jsonl",
+      "equal": true,
+      "first_sha256": "2bc39c6bbb833d01b5a03bfce2873ed787ecaa3d474d6b05331c5b3641629c26",
+      "repeat_sha256": "2bc39c6bbb833d01b5a03bfce2873ed787ecaa3d474d6b05331c5b3641629c26"
+    },
+    {
+      "path": "cases.jsonl",
+      "equal": true,
+      "first_sha256": "333d3c41ef4d3df1b0ba6e7a9ff5a44c8bcc5111203c0e4c058a889601865a99",
+      "repeat_sha256": "333d3c41ef4d3df1b0ba6e7a9ff5a44c8bcc5111203c0e4c058a889601865a99"
+    },
+    {
+      "path": "terminal.json",
+      "equal": true,
+      "first_sha256": "c52b1539a4d2fb988ecd4c549f1dff3c34d1f10b9b5faddbc2f32d8d91ead499",
+      "repeat_sha256": "c52b1539a4d2fb988ecd4c549f1dff3c34d1f10b9b5faddbc2f32d8d91ead499"
+    },
+    {
+      "path": "independent-validation.json",
+      "equal": true,
+      "first_sha256": "cbe65935c023312e651d68401bfc391f8fbf2cf8b598d45c6447d3c74713faa4",
+      "repeat_sha256": "cbe65935c023312e651d68401bfc391f8fbf2cf8b598d45c6447d3c74713faa4"
+    }
+  ],
+  "runtime_excluded": "Descriptive elapsed time is not a deterministic scientific output."
+}
