@@ -109,7 +109,7 @@ function renderShelf() {
   for (const row of rows.slice(page * 24, page * 24 + 24)) {
     const button = document.createElement('button'); button.className = 'case-choice';
     const title = document.createElement('strong'); title.textContent = labels[row.family];
-    const sub = document.createElement('span'); sub.textContent = `${row.signers} signers · roster of ${row.n} · ${row.id}`;
+    const sub = document.createElement('span'); sub.textContent = `${row.signers} signer${row.signers === 1 ? '' : 's'} · roster of ${row.n} · ${row.id}`;
     button.append(title, sub); button.addEventListener('click', () => select(row.id, true)); $('shelf').append(button);
   }
   $('empty').hidden = rows.length > 0; $('previous').disabled = page === 0; $('next-page').disabled = page + 1 >= pages;
