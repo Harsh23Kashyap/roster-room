@@ -8,3 +8,26 @@
 #ui-toolbar{display:flex;flex-wrap:wrap;max-width:calc(100vw - 32px);gap:4px;padding:8px!important}#ui-toolbar button{display:grid;place-items:center;width:32px!important;height:36px!important;min-height:36px;padding:4px!important;border:0}.toolbar-grip{display:grid;place-items:center;cursor:grab;touch-action:none;padding:4px}body[data-preview="phone"] .hero,body[data-preview="phone"] .approval-grid,body[data-preview="phone"] .review,body[data-preview="phone"] .context-row,body[data-preview="phone"] .filters{display:block}body[data-preview="phone"] .hero-figure{margin:32px 0 0}body[data-preview="phone"] .shelf{grid-template-columns:1fr}body[data-preview="phone"] .hero h1{font-size:calc(43px * var(--font-scale))}body[data-preview="phone"] main{padding-inline:20px}body[data-preview="phone"] .review>section,body[data-preview="phone"] .context-row>div{margin-bottom:24px}
 
 #ui-edit-bar{width:100%;max-height:80vh;overflow:auto}#ui-edit-bar>div:first-child{flex-wrap:wrap;gap:8px}#ui-edit-bar>div:first-child>div{flex-wrap:wrap;max-width:100%;min-width:0}
+
+body.motion-off *,body.motion-off *::before,body.motion-off *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+
+button{transition:none}.eyebrow{letter-spacing:0}
+#ui-toolbar{position:static!important;width:fit-content;margin:24px auto;cursor:default!important;touch-action:auto!important}
+#ui-toolbar button{min-width:44px;min-height:44px!important;width:44px!important;height:44px!important}
+#size-label{font-size:14px!important;opacity:1!important}
+#ui-edit-bar{max-height:55vh;overflow:auto}
+#ui-edit-bar>div:first-child>div:first-child>span{color:#233d44!important}
+#ui-edit-bar button[title]{min-width:44px;min-height:44px}
+#ui-edit-bar select{color:#233d44!important;background:#fcf9f1!important;min-height:44px}
+#ui-edit-bar label{color:#233d44!important}
+#ui-edit-bar svg,#ui-editor-modal svg{width:14px;height:14px;flex-shrink:0}
+#ui-editor-modal>div>div:first-child{flex-wrap:wrap;gap:12px}
+#ui-editor-modal button{min-height:44px}
+#ui-editor-modal button:focus-visible{outline:3px solid #c0dae5}
+#ui-editor-modal textarea{color:#f1ecdf!important}
+#tab-content,#tab-styles{color:#c7c9bf!important}
+
+.cost-legend{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:calc(14px * var(--font-scale));margin:8px 0}
+.cost-legend span::before{content:"";display:inline-block;width:20px;height:4px;background:var(--action);margin-right:8px;vertical-align:middle}
+.cost-legend span:last-child::before{background:var(--red)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero-figure{margin:0;max-width:560px}.cost-figure{padding:16px}}
