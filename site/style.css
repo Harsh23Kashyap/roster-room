@@ -31,3 +31,8 @@ button{transition:none}.eyebrow{letter-spacing:0}
 .cost-legend span::before{content:"";display:inline-block;width:20px;height:4px;background:var(--action);margin-right:8px;vertical-align:middle}
 .cost-legend span:last-child::before{background:var(--red)}
 @media(max-width:900px){.hero{grid-template-columns:1fr}.hero-figure{margin:0;max-width:560px}.cost-figure{padding:16px}}
+
+@media (max-width: 640px) {
+  .hero-figure svg text[font-size="14"],
+  .hero-figure svg text[font-size="15"] { font-size: 20px; }
+}
